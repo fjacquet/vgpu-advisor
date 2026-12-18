@@ -1,10 +1,5 @@
 export type Architecture =
-  | 'blackwell'
-  | 'ada'
-  | 'ampere'
-  | 'turing'
-  | 'volta'
-  | 'maxwell';
+  'blackwell' | 'ada' | 'ampere' | 'turing' | 'volta' | 'maxwell';
 
 export type ProfileSeries = 'Q' | 'B' | 'A' | 'C';
 
