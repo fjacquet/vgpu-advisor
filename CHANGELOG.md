@@ -9,8 +9,11 @@ Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.1.3] - 2026-12-18
+
 ### Security
 
+- Lockfile refresh: `vite` bumped past GHSA-p4f5-76q4-ffq7 (critical, dev server).
 - Lockfile refresh: `source-map-js` 1.2.1 → 1.2.2 (GHSA-68fv-2mgg-jv7q, dev-only).
 
 ### Added
